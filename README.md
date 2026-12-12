@@ -1,10 +1,6 @@
 # miPrimerRepo
-Mi primer repositorio. 
+Empezemos 
 
-Mi primer contribucion local para git hub.
+Mensaje desde github
 
-Un commit mas desde github
-
-Una actualizacion mas
-
-Una actualizacion desde mi rama local developer01
+Cambios desde mi rama developer01
